@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+   xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fondo"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textAlignment="textEnd"
+        style="@style/Pantalla"/>
+
+    <!-- Fila 1 -->
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:text="7" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="8" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="9" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="/" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="operacion"/>
+    </LinearLayout>
+
+    <!-- FILA 2 -->
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:text="4" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="5" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="6" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="*" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="operacion"/>
+
+    </LinearLayout>
+
+    <!-- FILA 3 -->
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:text="1" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="2" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="3" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="-" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="operacion"/>
+    </LinearLayout>
+
+    <!-- FILA 4 -->
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button android:text="0" style="@style/Boton" android:layout_weight="1"
+            android:onClick="numero"/>
+        <Button android:text="C" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="limpiar"/>
+        <Button android:text="=" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="calcular"/>
+        <Button android:text="+" style="@style/BotonOperacion" android:layout_weight="1"
+            android:onClick="operacion"/>
+
+    </LinearLayout>
+</LinearLayout>
